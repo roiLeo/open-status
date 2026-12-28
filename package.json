@@ -20,7 +20,7 @@
     ]
   },
   "devDependencies": {
-    "@nuxt/devtools": "4.3.0",
+    "@nuxt/devtools": "4.4.0",
     "@nuxt/eslint-config": "^1.17.0",
     "@nuxtjs/device": "4.0.0",
     "@nuxtjs/i18n": "^10.8.0",
@@ -35,9 +35,9 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/kit": "^4.7.1",
-    "@nuxt/ui": "4.13.2",
+    "@nuxt/ui": "4.13.3",
     "@vueuse/core": "^15.1.0",
     "dayjs": "^1.11.23",
     "sqlite3": "^6.0.1"
